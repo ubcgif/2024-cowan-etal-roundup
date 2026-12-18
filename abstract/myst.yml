@@ -39,13 +39,9 @@ project:
     - inversion
     - airborne natural source EM
     - electromagnetics
-site:
-  template: article-theme
-  actions:
+  downloads:
     - title: Slides
       url: presentation/2024_cowan_etal_roundup.pdf
-      static: true
-    # - title: slides
-    #   url: presentation/SLIDES-NAME.pdf
-    #   static: true
+site:
+  template: article-theme
   # domains: []
